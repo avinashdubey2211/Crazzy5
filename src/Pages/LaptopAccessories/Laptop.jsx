@@ -1108,6 +1108,7 @@ const Laptop = () => {
           className="flex gap-4 overflow-x-auto scroll-smooth py-2 px-1 scrollbar-hide"
         >
           {product_deatils.map((item) => (
+            
             <div
               key={item.id}
               className="

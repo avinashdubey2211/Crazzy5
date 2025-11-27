@@ -1,549 +1,769 @@
-// import React from 'react'
+
+// import React, { useState } from "react";
 
 // const Header = () => {
-//   return (
-//     <section
-//       className="bg-white  text-black font-semibold 
-//         flex justify-center gap-10 py-2 text-sm shadow-md shadow-amber-400 shadow-b-lg relative z-10"
-//     >
-//       <a href="#">Books & More</a>
-//       <a href="#">Mobiles & Tablets</a>
-//       <a href="#">TVs & Electronics</a>
-//       <a href="#">Laptop & Accessories</a>
-//       <a href="#">Computer & Peripherals</a>
-//       <a href="#">Smart Technology</a>
-//       <a href="#">Mobile Accessories</a>
-//     </section>
+//   const [openBooks, setOpenBooks] = useState(false);
+//   const [openMobiles, setOpenMobiles] = useState(false);
+//   const [openTv, setOpenTv] = useState(false);
+//   const [openGrocery, setOpenGrocery] = useState(false);
+//   const [openSports, setOpenSports] = useState(false);
+
+
+
+//   const closeAll = () => {
+//     setOpenBooks(false);
+//     setOpenMobiles(false);
+//     setOpenTv(false);
+//      setOpenGrocery(false);
+//      setOpenSports(false);
+//   };
+
+//   const data = [
+//     {
+//       id: 14,
+//       title: "Fashion",
+//       url: "https://mweb.aaraglobal.com",
+//       image:
+//         "https://amakastore.s3.amazonaws.com/media/main_header_image/images_1.png",
+//       ordering: 1,
+//       store: null,
+//       business_type: null,
+//       sub_business_type: null,
+//       main_category: 292,
+//       subcategory: null,
+//       sub_subcategory: null,
+//       brand: null,
+//       pagedesign_id: null,
+//       category_name: "Men's Shoes",
+//       subcategory_name: null,
+//       brand_name: null,
+//       customization_header: [
+//         {
+//           id: 17,
+//           title: "help suport",
+//           url: "http://localhost:3000/",
+//           image:
+//             "https://amakastore.s3.amazonaws.com/media/header_image/recent3_Mfe9ZmU.png",
+//           ordering: 1,
+//           main_customization_header: 14,
+//           store: null,
+//           business_type: null,
+//           sub_business_type: null,
+//           main_category: 203,
+//           subcategory: null,
+//           sub_subcategory: null,
+//           brand: null,
+//           pagedesign_id: null,
+//           category_name: "Personal Care",
+//           subcategory_name: null,
+//           brand_name: null,
+//           main_customization_header_name: "Fashion",
+//           sub_header: [],
+//         },
+//         {
+//           id: 18,
+//           title: "books",
+//           url: "http://localhost:3000/",
+//           image:
+//             "https://amakastore.s3.amazonaws.com/media/header_image/recent3_MUIfn3u.png",
+//           ordering: 2,
+//           main_customization_header: 14,
+//           store: null,
+//           business_type: null,
+//           sub_business_type: null,
+//           main_category: 203,
+//           subcategory: 234,
+//           sub_subcategory: null,
+//           brand: null,
+//           pagedesign_id: null,
+//           category_name: "Personal Care",
+//           subcategory_name: null,
+//           brand_name: null,
+//           main_customization_header_name: "Fashion",
+//           sub_header: [],
+//         },
+//         {
+//           id: 21,
+//           title: "Nitesh Header",
+//           url: "https://niteshyadav.com/new",
+//           image: null,
+//           ordering: 2,
+//           main_customization_header: 14,
+//           store: null,
+//           business_type: null,
+//           sub_business_type: null,
+//           main_category: null,
+//           subcategory: null,
+//           sub_subcategory: null,
+//           brand: null,
+//           pagedesign_id: null,
+//           category_name: null,
+//           subcategory_name: null,
+//           brand_name: null,
+//           main_customization_header_name: "Fashion",
+//           sub_header: [
+//             {
+//               id: 23,
+//               title: "New SubHeader",
+//               url: "https://nitesh.com/new",
+//               image: null,
+//               ordering: 2,
+//               customization_header: 21,
+//               store: null,
+//               business_type: null,
+//               sub_business_type: null,
+//               main_category: null,
+//               subcategory: null,
+//               sub_subcategory: null,
+//               brand: null,
+//               pagedesign_id: null,
+//               category_name: null,
+//               subcategory_name: null,
+//               brand_name: null,
+//             },
+//           ],
+//         },
+//         {
+//           id: 19,
+//           title: "yup",
+//           url: "http://localhost:3000/",
+//           image:
+//             "https://amakastore.s3.amazonaws.com/media/header_image/recent3_RWNZ68S.png",
+//           ordering: 3,
+//           main_customization_header: 14,
+//           store: null,
+//           business_type: null,
+//           sub_business_type: null,
+//           main_category: 203,
+//           subcategory: 234,
+//           sub_subcategory: null,
+//           brand: 2047,
+//           pagedesign_id: null,
+//           category_name: "Personal Care",
+//           subcategory_name: null,
+//           brand_name: null,
+//           main_customization_header_name: "Fashion",
+//           sub_header: [],
+//         },
+//       ],
+//     },
+//     {
+//       id: 15,
+//       title: "Appliances",
+//       url: "https://mweb.aaraglobal.com",
+//       image:
+//         "https://amakastore.s3.amazonaws.com/media/main_header_image/download_2.png",
+//       ordering: 2,
+//       store: null,
+//       business_type: null,
+//       sub_business_type: null,
+//       main_category: 362,
+//       subcategory: null,
+//       sub_subcategory: null,
+//       brand: null,
+//       pagedesign_id: null,
+//       category_name: "Grocery",
+//       subcategory_name: null,
+//       brand_name: null,
+//       customization_header: [],
+//       sub_header: [],
+//     },
+//     {
+//       id: 16,
+//       title: "Home & Furniture",
+//       url: "http://localhost:3000/all-products",
+//       image:
+//         "https://amakastore.s3.amazonaws.com/media/main_header_image/images_2.png",
+//       ordering: 3,
+//       store: null,
+//       business_type: null,
+//       sub_business_type: null,
+//       main_category: 198,
+//       subcategory: null,
+//       sub_subcategory: null,
+//       brand: null,
+//       pagedesign_id: 1,
+//       category_name: "Tv's & Electronics",
+//       subcategory_name: null,
+//       brand_name: null,
+//       customization_header: [],
+//       sub_header: [],
+//     },
+//     {
+//       id: 17,
+//       title: "Grocery & Gourmet Foods",
+//       url: "https://mweb.aaraglobal.com",
+//       image:
+//         "https://amakastore.s3.amazonaws.com/media/main_header_image/images_3.png",
+//       ordering: 4,
+//       store: null,
+//       business_type: null,
+//       sub_business_type: null,
+//       main_category: 362,
+//       subcategory: null,
+//       sub_subcategory: null,
+//       brand: null,
+//       pagedesign_id: null,
+//       category_name: "Grocery",
+//       subcategory_name: null,
+//       brand_name: null,
+//       customization_header: [],
+//       sub_header: [],
+//     },
+//     {
+//       id: 24,
+//       title: "Sports, Books & More",
+//       url: "https://mweb.aaraglobal.com",
+//       image:
+//         "https://amakastore.s3.amazonaws.com/media/main_header_image/pic12.webp",
+//       ordering: 6,
+//       store: null,
+//       business_type: null,
+//       sub_business_type: null,
+//       main_category: 331,
+//       subcategory: null,
+//       sub_subcategory: null,
+//       brand: null,
+//       pagedesign_id: null,
+//       category_name: "Kk resturant",
+//       subcategory_name: null,
+//       brand_name: null,
+//       customization_header: [],
+//       sub_header: [],
+//     },
+//   ];
+
+//   // ===============
+//   // EXTRACT COLUMNS
+//   // ===============
+//   const fashion = data[0];
+
+//   const helpSupport = fashion.customization_header.find(
+//     (i) => i.title === "help suport"
 //   );
-// }
+//   const books = fashion.customization_header.find((i) => i.title === "books");
+//   const nitesh = fashion.customization_header.find(
+//     (i) => i.title === "Nitesh Header"
+//   );
+//   const yup = fashion.customization_header.find((i) => i.title === "yup");
 
-// export default Header
+//   const newSubHeader =
+//     nitesh?.sub_header?.length > 0 ? nitesh.sub_header[0] : null;
+
+//   const columns = [helpSupport, books, nitesh, newSubHeader, yup];
 
 
+//     const appliances = data.find((item) => item.id === 15);
+
+//     const mobileColumns = [null, null, null, null, appliances];
+
+  
+//    const homeData = data.find((item) => item.id === 16);
+//    const tvColumns = [null, null, null, null, homeData];
+
+//   const FoodsData = data.find((item) => item.id === 17);
+//   const GroceryColumns = [null, null, null, null, FoodsData];
+
+//   const SportsData = data.find((item) => item.id === 24);
+//   const SportsColumns = [null, null, null, null, SportsData];
+
+
+//   return (
+//     <>
+//       {/* --- TOP NAV ------ */}
+//       <section
+//         className="bg-white text-black font-semibold 
+//         flex justify-center gap-20 py-3 text-sm shadow-md relative z-20"
+//       >
+//         <button
+//           onClick={() => {
+//             closeAll();
+//             setOpenBooks(true);
+//           }}
+//           className="hover:text-orange-600"
+//         >
+//           Fashion
+//         </button>
+
+//         <button
+//           onClick={() => {
+//             closeAll();
+//             setOpenMobiles(true);
+//           }}
+//           className="hover:text-orange-600"
+//         >
+//           Appliances
+//         </button>
+
+//         <button
+//           onClick={() => {
+//             closeAll();
+//             setOpenTv(true);
+//           }}
+//           className="hover:text-orange-600"
+//         >
+//           Home & Furniture
+//         </button>
+
+//         <button
+//           onClick={() => {
+//             closeAll();
+//             setOpenGrocery(true);
+//           }}
+//           className="hover:text-orange-600"
+//         >
+//           Grocery & Gourmet Foods
+//         </button>
+
+//         <button
+//           onClick={() => {
+//             closeAll();
+//             setOpenSports(true);
+//           }}
+//           className="hover:text-orange-600"
+//         >
+//           Sports, Books & More
+//         </button>
+//       </section>
+
+//       {/* ------ MEGA MENU ------ */}
+//       {openBooks && (
+//         <div className=" relative  grid grid-cols-5 gap-6 py-0 px-4 bg-white shadow-md mx-10 mt-2 rounded-lg">
+//           {columns.map((col, index) => (
+//             <div
+//               key={index}
+//               className={`p-4 rounded-md ${
+//                 index % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+//               }`}
+//             >
+//               <button
+//                 onClick={closeAll}
+//                 className="absolute -top-3 right-2 text-2xl font-bold z-50"
+//               >
+//                 ✕
+//               </button>
+
+//               {col ? (
+//                 <>
+//                   {/* Main Title */}
+//                   <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+//                     {col.title}
+//                   </h2>
+
+//                   {/* Image */}
+//                   {col.image && (
+//                     <img
+//                       src={col.image}
+//                       alt={col.title}
+//                       className="w-full h-120 object-cover mb-2"
+//                     />
+//                   )}
+
+//                   {/* URL */}
+//                   <p className="text-sm">{col.url}</p>
+
+//                   {/* ✅ Show Only If Sub-Header Exists */}
+//                   {col.sub_header && col.sub_header.length > 0 && (
+//                     <div className="mt-3 pl-2">
+//                       {col.sub_header.map((sub) => (
+//                         <div key={sub.id} className="mb-2">
+//                           <p className="text-sm font-medium text-black">
+//                             {sub.title}
+//                           </p>
+//                           {/* <p className="text-xs text-gray-600">{sub.url}</p> */}
+//                         </div>
+//                       ))}
+//                     </div>
+//                   )}
+//                 </>
+//               ) : (
+//                 <p className="text-gray-400 italic">No Data</p>
+//               )}
+//             </div>
+//           ))}
+//         </div>
+//       )}
+
+//       {/* ------ MEGA MENU — MOBILES ------ */}
+//       {openMobiles && (
+//         <div className="  relative grid grid-cols-5 gap-6 p-6 bg-white shadow-md mx-10 mt-4 rounded-lg">
+//           {mobileColumns.map((col, index) => (
+//             <div
+//               key={index}
+//               // className={` p-4 rounded-md ${
+//               //   index % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+//               // }`
+//             >
+//               <button
+//                 onClick={closeAll}
+//                 className="absolute top-0 right-2 text-2xl font-bold z-50"
+//               >
+//                 ✕
+//               </button>
+//               {col ? (
+//                 <>
+//                   <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+//                     {col.title}
+//                   </h2>
+
+//                   {col.image && (
+//                     <img
+//                       src={col.image}
+//                       alt={col.title}
+//                       className="w-full h-80 object-cover mb-2"
+//                     />
+//                   )}
+
+//                   <p className="text-sm">{col.url}</p>
+//                 </>
+//               ) : (
+//                 <p className="text-gray-400 italic">No Data</p>
+//               )}
+//             </div>
+//           ))}
+//         </div>
+//       )}
+
+//       {/* ------ MEGA MENU — HOME & FURNITURE ------*/}
+//       {openTv && (
+//         <div className=" relative grid grid-cols-5 gap-6 p-6 bg-white shadow-md mx-10 mt-4 rounded-lg">
+//           {tvColumns.map((col, index) => (
+//             <div
+//               key={index}
+//               // className={`p-4 rounded-md ${
+//               //   index % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+//               // }`}
+//             >
+//               <button
+//                 onClick={closeAll}
+//                 className="absolute top-0 right-2 text-2xl font-bold z-50"
+//               >
+//                 ✕
+//               </button>
+//               {col ? (
+//                 <>
+//                   <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+//                     {col.title}
+//                   </h2>
+
+//                   {col.image && (
+//                     <img
+//                       src={col.image}
+//                       alt={col.title}
+//                       className="w-full h-80 object-cover mb-2"
+//                     />
+//                   )}
+
+//                   <p className="text-sm">{col.url}</p>
+//                 </>
+//               ) : (
+//                 <p className="text-gray-400 italic">No Data</p>
+//               )}
+//             </div>
+//           ))}
+//         </div>
+//       )}
+
+//       {/* ------ MEGA MENU — GROCERY ------*/}
+//       {openGrocery && (
+//         <div className="relative  grid grid-cols-5 gap-6 p-6 bg-white shadow-md mx-10 mt-4 rounded-lg">
+//           {GroceryColumns.map((col, index) => (
+//             <div
+//               key={index}
+//               className={`p-4 rounded-md ${
+//                 index % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+//               }`}
+//             >
+//               <button
+//                 onClick={closeAll}
+//                 className="absolute top-0 right-2 text-2xl font-bold z-50"
+//               >
+//                 ✕ 
+//               </button>
+//               {col ? (
+//                 <>
+//                   <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+//                     {col.title}
+//                   </h2>
+
+//                   {col.image && (
+//                     <img
+//                       src={col.image}
+//                       alt={col.title}
+//                       className="w-full h-80 object-cover mb-2"
+//                     />
+//                   )}
+
+//                   <p className="text-sm">{col.url}</p>
+//                 </>
+//               ) : (
+//                 <p className="text-gray-400 italic">No Data</p>
+//               )}
+//             </div>
+//           ))}
+//         </div>
+//       )}
+
+//       {/* ------ MEGA MENU — SPORTS ------*/}
+//       {openSports && (
+//         <div className=" relative  grid grid-cols-5 gap-6 p-6 bg-white shadow-md mx-10 mt-4 rounded-lg">
+//           {SportsColumns.map((col, index) => (
+//             <div
+//               key={index}
+//               // className={`p-4 rounded-md ${
+//               //   index % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+//               // }`}
+//             >
+//               <button
+//                 onClick={closeAll}
+//                 className="absolute top-0 right-2 text-2xl font-bold z-50"
+//               >
+//                 ✕
+//               </button>
+//               {col ? (
+//                 <>
+//                   <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+//                     {col.title}
+//                   </h2>
+
+//                   {col.image && (
+//                     <img
+//                       src={col.image}
+//                       alt={col.title}
+//                       className="w-full h-120 object-cover mb-2"
+//                     />
+//                   )}
+
+//                   <p className="text-sm">{col.url}</p>
+//                 </>
+//               ) : (
+//                 <p className="text-gray-400 italic">No Data</p>
+//               )}
+//             </div>
+//           ))}
+//         </div>
+//       )}
+//     </>
+//   );
+// };
+
+// export default Header;
 import React, { useState } from "react";
 
 const Header = () => {
-  const [openBooks, setOpenBooks] = useState(false);
-  const [openMobiles, setOpenMobiles] = useState(false);
-    const [openTv, setOpenTv] = useState(false);
+  const [activeMenu, setActiveMenu] = useState("");
+  const [mobileOpen, setMobileOpen] = useState(false);
 
+  const closeAll = () => setActiveMenu("");
 
-  const closeAll = () => {
-    setOpenBooks(false);
-    setOpenMobiles(false);
-     setOpenTv(false);
+  const data = [
+    {
+      id: 14,
+      title: "Fashion",
+      url: "https://mweb.aaraglobal.com",
+      image:
+        "https://amakastore.s3.amazonaws.com/media/main_header_image/images_1.png",
+      customization_header: [
+        {
+          id: 17,
+          title: "help suport",
+          url: "http://localhost:3000/",
+          image:
+            "https://amakastore.s3.amazonaws.com/media/header_image/recent3_Mfe9ZmU.png",
+          sub_header: [],
+        },
+        {
+          id: 18,
+          title: "books",
+          url: "http://localhost:3000/",
+          image:
+            "https://amakastore.s3.amazonaws.com/media/header_image/recent3_MUIfn3u.png",
+          sub_header: [],
+        },
+        {
+          id: 21,
+          title: "Nitesh Header",
+          url: "https://niteshyadav.com/new",
+          image: null,
+          sub_header: [
+            {
+              id: 23,
+              title: "New SubHeader",
+              url: "https://nitesh.com/new",
+            },
+          ],
+        },
+        {
+          id: 19,
+          title: "yup",
+          url: "http://localhost:3000/",
+          image:
+            "https://amakastore.s3.amazonaws.com/media/header_image/recent3_RWNZ68S.png",
+          sub_header: [],
+        },
+      ],
+    },
+    {
+      id: 15,
+      title: "Appliances",
+      image:
+        "https://amakastore.s3.amazonaws.com/media/main_header_image/download_2.png",
+      url: "https://mweb.aaraglobal.com",
+    },
+    {
+      id: 16,
+      title: "Home & Furniture",
+      image:
+        "https://amakastore.s3.amazonaws.com/media/main_header_image/images_2.png",
+      url: "http://localhost:3000/all-products",
+    },
+    {
+      id: 17,
+      title: "Grocery & Gourmet Foods",
+      image:
+        "https://amakastore.s3.amazonaws.com/media/main_header_image/images_3.png",
+      url: "https://mweb.aaraglobal.com",
+    },
+    {
+      id: 24,
+      title: "Sports, Books & More",
+      image:
+        "https://amakastore.s3.amazonaws.com/media/main_header_image/pic12.webp",
+      url: "https://mweb.aaraglobal.com",
+    },
+  ];
 
+  // Fashion columns
+  const fashion = data[0];
+  const fashionCols = [
+    fashion.customization_header[0],
+    fashion.customization_header[1],
+    fashion.customization_header[2],
+    fashion.customization_header[2]?.sub_header?.[0],
+    fashion.customization_header[3],
+  ];
+
+  // Other menus
+  const appliancesCols = [null, null, null, null, data[1]];
+  const homeCols = [null, null, null, null, data[2]];
+  const groceryCols = [null, null, null, null, data[3]];
+  const sportsCols = [null, null, null, null, data[4]];
+
+  const getColumns = () => {
+    if (activeMenu === "Fashion") return fashionCols;
+    if (activeMenu === "Appliances") return appliancesCols;
+    if (activeMenu === "Home") return homeCols;
+    if (activeMenu === "Grocery") return groceryCols;
+    if (activeMenu === "Sports") return sportsCols;
+    return [];
   };
+
+  const columns = getColumns();
 
   return (
     <>
-      {/* TOP NAV */}
-      <section
-        className="bg-white text-black font-semibold 
-        flex justify-center gap-10 py-3 text-sm shadow-md relative z-20"
-      >
+      {/* NAVBAR */}
+      <section className="bg-white text-black font-semibold flex justify-between items-center px-4 py-3 shadow-md relative z-20">
+        {/* Logo */}
+        <div className="text-lg font-bold">ShopLogo</div>
+
+        {/* Desktop Menu */}
+        <div className="hidden md:flex gap-12 text-sm">
+          {data.map((item) => (
+            <button
+              key={item.id}
+              onClick={() => setActiveMenu(item.title)}
+              className="hover:text-orange-600"
+            >
+              {item.title}
+            </button>
+          ))}
+        </div>
+
+        {/* Mobile Hamburger */}
         <button
-          onClick={() => {
-            closeAll();
-            setOpenBooks(true);
-          }}
-          className="hover:text-orange-600"
+          className="md:hidden text-2xl"
+          onClick={() => setMobileOpen(!mobileOpen)}
         >
-          Books & More
+          ☰
         </button>
-
-        <button
-          onClick={() => {
-            closeAll();
-            setOpenMobiles(true);
-          }}
-          className="hover:text-orange-600"
-        >
-          Mobiles & Tablets
-        </button>
-
-        {/* <a href="#" className="hover:text-orange-600">
-          TVs & Electronics
-        </a> */}
-
-        <button
-          onClick={() => {
-            closeAll();
-            setOpenTv(true);
-          }}
-          className="hover:text-orange-600"
-        >
-          TVs & Electronics
-        </button>
-
-        <a href="#" className="hover:text-orange-600">
-          Laptop & Accessories
-        </a>
-        <a href="#" className="hover:text-orange-600">
-          Computer & Peripherals
-        </a>
-        <a href="#" className="hover:text-orange-600">
-          Smart Technology
-        </a>
-        <a href="#" className="hover:text-orange-600">
-          Mobile Accessories
-        </a>
       </section>
 
-      {/* ---------------------------------------------------------
-         MEGA MENU 1 — BOOKS & MORE  
-      ---------------------------------------------------------- */}
-      {openBooks && (
-        <div
-          
-          className="fixed top-[70px] inset-x-16 h-[calc(100vh-80px)] 
-          bg-white z-10 px-10 py-8 overflow-auto rounded-lg shadow-lg"
-        >
-          <button
-            onClick={closeAll}
-            className="absolute top-4 right-8 text-2xl font-bold"
-          >
-            ✕
-          </button>
-
-          {/* Mega Menu Container */}
-          <div className="grid grid-cols-6 gap-6">
-            {/* COL 1 */}
-            <div
-              className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]
-"
+      {/* MOBILE MENU DRAWER */}
+      {mobileOpen && (
+        <div className="md:hidden bg-white shadow-md p-4 space-y-3">
+          {data.map((item) => (
+            <button
+              key={item.id}
+              onClick={() => {
+                setActiveMenu(item.title);
+                setMobileOpen(false);
+              }}
+              className="block w-full text-left py-2 border-b"
             >
-              <h3 className="font-bold text-orange-600 mb-2">Mobiles</h3>
-              <p>Galaxy AI Phones</p>
-              <p>IPhones</p>
-              <p>Smart Phones</p>
-              <p>Basic Phones</p>
-
-              <h3 className="font-bold text-orange-600 mt-4 mb-2">
-                Mobile Brands
-              </h3>
-              <p>Apple</p>
-              <p>Samsung</p>
-              <p>OnePlus</p>
-              <p>Google</p>
-              <p>Nokia</p>
-              <p>Nothing</p>
-              <p>Vivo</p>
-              <p>Oppo</p>
-              <p>Redmi</p>
-              <p>Xiaomi</p>
-              <p>Realme</p>
-            </div>
-
-            {/* COL 2 */}
-            <div
-              className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]
-"
-            >
-              <h3 className="font-bold text-orange-600 mb-1">Carvaan</h3>
-              <p>Carvaan</p>
-              <p>Itel</p>
-              <p>Tecno</p>
-              <p>HMD</p>
-              <p>POCO</p>
-
-              <h3 className="font-bold text-orange-600 mt-4 mb-2">
-                Mobile Accessories
-              </h3>
-              <p>Chargers</p>
-              <p>Adapters</p>
-              <p>Car Chargers</p>
-              <p>Wall Chargers</p>
-              <p>Wireless Chargers</p>
-              <p>Cables & Connectors</p>
-              <p>Headphones & Headsets</p>
-              <p>Wired</p>
-              <p>Wireless</p>
-              <p>True Wireless</p>
-              <p>Bluetooth Speakers</p>
-            </div>
-
-            {/* COL 3 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <h3 className="font-bold text-orange-600 mb-2">Cases & Covers</h3>
-              <p>Powerbanks</p>
-              <p>Memory Cards</p>
-              <p>Mobile Holders</p>
-              <p>Pendrives</p>
-              <p>Screen Protectors</p>
-
-              <h3 className="font-bold text-orange-600 mt-2 mb-2">
-                Accessories Brands
-              </h3>
-              <p>Apple</p>
-              <p>Samsung</p>
-              <p>Boat</p>
-              <p>Bose</p>
-              <p>Marshall</p>
-              <p>Sony</p>
-              <p>Realme</p>
-              <p>Noise</p>
-              <p>Anker Soundcore</p>
-              <p>Conekt</p>
-            </div>
-
-            {/* COL 4 */}
-            <div
-              className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]
-"
-            >
-              <p>Fingers</p>
-              <p>Gripp</p>
-              <p>Inbase</p>
-              <p>SanDisk</p>
-              <p>Heiger</p>
-              <p>Space</p>
-              <p>Ambrane</p>
-              <p>HapiPola</p>
-              <p>Cool Touch</p>
-              <p>Flifit</p>
-              <p>New Case</p>
-              <p>Smart Touch</p>
-              <p>Pc</p>
-              <p>JBL</p>
-              <p>Lapcare</p>
-              <p>Swiss Military</p>
-              <p>Arrow</p>
-            </div>
-
-            {/* COL 5 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <p>RIBET</p>
-              <p>Redmi</p>
-              <p>Zebronics</p>
-              <p>LG</p>
-              <p>PowerUp</p>
-              <p>Tecno</p>
-              <p>Yarr</p>
-              <p>Nothing</p>
-              <p>Skullcandy</p>
-              <p>OnePlus</p>
-            </div>
-
-            {/* COL 6 - IMAGE */}
-            <div className="bg-gray-100 p-4 rounded flex items-center justify-center">
-              <img
-                src="https://img-prd-pim.poorvika.com/navigation/Google-Pixel-10-Pro-5G.webp"
-                className="rounded-lg h-full w-full"
-                alt="Google Pixel"
-              />
-            </div>
-          </div>
+              {item.title}
+            </button>
+          ))}
         </div>
       )}
 
-      {/* MEGA MENU 2 — MOBILES & TABLETS  */}
-      {openMobiles && (
+      {/* MEGA MENU (RESPONSIVE) */}
+      {activeMenu && (
         <div
-          onClick={closeAll}
-          className="fixed top-[70px] inset-x-16 h-[calc(100vh-80px)] 
-          bg-white z-10 px-10 py-8 overflow-auto rounded-lg shadow-lg"
+          className="
+          relative 
+          grid 
+          grid-cols-1 md:grid-cols-5 
+          gap-6 p-6 bg-white shadow-lg mx-2 md:mx-10 mt-2 
+          rounded-lg
+        "
         >
+          {/* Close */}
           <button
             onClick={closeAll}
-            className="absolute top-4 right-8 text-2xl font-bold"
+            className="absolute -top-3 right-2 text-2xl font-bold"
           >
             ✕
           </button>
 
-          {/* Mega Menu Container */}
-          <div className="grid grid-cols-6 gap-6">
-            {/* COL 1 */}
+          {columns.map((col, i) => (
             <div
-              className="bg-[#ebebeb] p-6 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]
-  "
+              key={i}
+              className={`p-4 rounded-md ${
+                i % 2 === 0 ? "bg-[#ebebeb]" : "bg-white"
+              }`}
             >
-              <h3 className="font-bold text-orange-600 mb-2">Laptops</h3>
-              <p>MacBooks</p>
-              <p>MacBooks Air</p>
-              <p>MacBooks Pro</p>
-              <p>2 In 1 Laptops</p>
-              <p>Gaming Laptops</p>
-              <p>Windows Laptops</p>
+              {col ? (
+                <>
+                  <h2 className="font-bold text-lg mb-2 text-[#ff5e29]">
+                    {col.title}
+                  </h2>
 
-              <h3 className="font-bold text-orange-600 mb-2">Laptop Brands</h3>
-              <p>Apple</p>
-              <p>Asus</p>
-              <p>Dell</p>
-              <p>HP</p>
-              <p>Lenovo</p>
-              <p>Acer</p>
-              <p>Samsung</p>
+                  {col.image && (
+                    <img
+                      src={col.image}
+                      alt={col.title}
+                      className="w-full h-32 object-cover mb-2"
+                    />
+                  )}
 
-              <h3 className="font-bold text-orange-600 mb-2">Desktop PCs</h3>
-              <p>All In One PCs</p>
+                  <p className="text-sm">{col.url}</p>
+
+                  {col.sub_header?.length > 0 && (
+                    <div className="mt-3 pl-2">
+                      {col.sub_header.map((s) => (
+                        <p key={s.id} className="text-sm font-medium">
+                          {s.title}
+                        </p>
+                      ))}
+                    </div>
+                  )}
+                </>
+              ) : (
+                <p className="text-gray-400 italic">No Data</p>
+              )}
             </div>
-
-            {/* COL 2 */}
-            <div className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <p>IMac</p>
-              <p>Tower PCs</p>
-              <p>Mini PCs</p>
-              <h3 className="font-bold text-orange-600 mb-2">
-                Refurbished Laptops
-              </h3>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Computer & Laptop Accessories
-              </h3>
-              <p>Chargers</p>
-              <p>Adapters</p>
-              <p>Printers</p>
-              <p>Cables</p>
-              <p>Connectors</p>
-              <p>External Data Storage</p>
-              <p>External Hard Disks</p>
-              <p>External Solid State Drives</p>
-              <p>Keyboards</p>
-              <p>Laptop Stands</p>
-              <p>Laptop Cooling Pads</p>
-              <p>Laptop Bags</p>
-            </div>
-
-            {/* COL 3 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <p>Mouse</p>
-              <p>Pendrives</p>
-              <p>Stylus Pens</p>
-              <p>Screen Protectors</p>
-              <p>Webcams</p>
-              <p>Mouse Pad</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Networking</h3>
-              <p>Data Card & Dongles</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Tabs & IPad</h3>
-              <p>IPad</p>
-              <p>Tabs</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Brands</h3>
-              <p>Apple</p>
-              <p>Lenovo</p>
-              <p>Samsung</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Tabs & IPad Accessories
-              </h3>
-              <p>Chargers</p>
-            </div>
-
-            {/* COL 4 */}
-            <div className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <p>Adapters</p>
-              <p>Cases & Covers</p>
-              <p>Screen Protectors</p>
-              <p>Pencil</p>
-              <p>Cables</p>
-              <p>Tab Keyboards</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Computer Peripherals
-              </h3>
-              <p>Monitors</p>
-              <p>Power Supplies</p>
-              <p>Cabinets</p>
-              <p>Coolers</p>
-              <p>Motherboards</p>
-              <p>Internal Storage Devices</p>
-              <p>Headphone Stands</p>
-              <p>Graphics Cards</p>
-              <p>Headphones</p>
-              <p>Memory</p>
-            </div>
-
-            {/* COL 5 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <p>Desktop Ram</p>
-              <p>Laptop Ram</p>
-              <p>Processors</p>
-              <p>UPS</p>
-              <p>Software</p>
-              <p>Office Tools</p>
-              <p>Operating Software</p>
-            </div>
-
-            {/* COL 6 - IMAGE */}
-            <div className="bg-[#ebebeb] p-4 rounded flex items-center justify-center">
-              <img
-                src="https://img-prd-pim.poorvika.com/navigation/Lenovo-LOQ-gaming-laptop-W.webp"
-                className="rounded-lg h-full w-full"
-                alt="Laptop"
-              />
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* MEGA MENU 3 —    TVs & Electronics  */}
-      {openTv && (
-        <div
-          onClick={closeAll}
-          className="fixed top-[70px] inset-x-16 h-[calc(100vh-80px)] 
-          bg-white z-10 px-10 py-8 overflow-auto rounded-lg shadow-lg"
-        >
-          <button
-            onClick={closeAll}
-            className="absolute top-4 right-8 text-2xl font-bold"
-          >
-            ✕
-          </button>
-
-          {/* Mega Menu Container */}
-          <div className="grid grid-cols-6 gap-6">
-            {/* COL 1 */}
-            <div
-              className="bg-[#ebebeb] p-6 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]
-  "
-            >
-              <h3 className="font-bold text-orange-600 mb-2">Television</h3>
-              <p>8K Ultra HD TVs</p>
-              <p>4K Ultra HD TVs</p>
-              <p>Full HD TVs</p>
-              <p>HD TVs</p>
-              <p>QLED TVs</p>
-              <p>OLED TVs</p>
-              <p>Smart TVs</p>
-              <p>Android TVs</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">TV Brands</h3>
-              <p>Haier</p>
-              <p>LG</p>
-              <p>Mi</p>
-              <p>Redmi</p>
-              <p>Realme</p>
-              <p>Samsung</p>
-              <p>Sony</p>
-            </div>
-
-            {/* COL 2 */}
-            <div className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <h3 className="font-bold text-orange-600 mb-2">Brands</h3>
-              <p>TCL</p>
-              <p>Zebronics</p>
-              <p>Happyu</p>
-              <p>Xiaomi</p>
-              <p>Cellecor</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">TV Screen Size</h3>
-              <p>28 - 32 Inch</p>
-              <p>39 - 43 Inch</p>
-              <p>48 - 55 Inch</p>
-              <p>60 - 79 Inch</p>
-              <p>80 Inch & Above</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">TV Accessories</h3>
-              <p>Stabilizers</p>
-              <p>Surge Protectors</p>
-              <p>Cables</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Entertainment</h3>
-              <p>Gaming</p>
-              <p>NEXT</p>
-            </div>
-
-            {/* COL 3 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <h3 className="font-bold text-orange-600 mb-2">Console</h3>
-              <p>Console</p>
-              <p>Controllers</p>
-              <p>Headset</p>
-              <p>Games</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Streaming Devices
-              </h3>
-              <p>TV Stick</p>
-              <p>TV Box</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Gaming Accessories
-              </h3>
-              <p>Gaming Chairs</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Audio</h3>
-              <p>Luxury Audio Brands</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">
-                Headphones & Headsets
-              </h3>
-              <p>Wired</p>
-              <p>Wireless</p>
-              <p>True Wireless</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Speakers</h3>
-              <p>Bluetooth Speakers</p>
-
-              <p>NEXT</p>
-            </div>
-
-            {/* COL 4 */}
-            <div className="bg-white p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <h3 className="font-bold text-orange-600 mb-2">Music Player</h3>
-              <p>Music Player</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Speakers</h3>
-              <p>Party Speakers</p>
-              <p>Portable Speakers</p>
-              <p>Smart Speakers</p>
-              <p>Sound Bars</p>
-
-              <h3 className="font-bold text-orange-600 mb-2">Audio Brands</h3>
-              <p>Apple</p>
-              <p>Amazon</p>
-              <p>Anker Soundcore</p>
-              <p>Bose</p>
-              <p>Boat</p>
-              <p>Conekt</p>
-              <p>JBL</p>
-              <p>LG</p>
-              <p>Marshall</p>
-              <p>Noise</p>
-              <p>Redmi</p>
-
-              <p>NEXT</p>
-            </div>
-
-            {/* COL 5 */}
-            <div className="bg-[#ebebeb] p-4 rounded font-roboto text-[14px] font-normal leading-[28px] text-[#606060]">
-              <h3 className="font-bold text-orange-600 mb-2">
-                Audio Brands (More)
-              </h3>
-              <p>Realme</p>
-              <p>Sony</p>
-              <p>Skullcandy</p>
-              <p>Samsung</p>
-              <p>Ambrane</p>
-              <p>HapiPola</p>
-              <p>Zebronics</p>
-              <p>Gionee</p>
-              <p>Fingers</p>
-              <p>HP</p>
-              <p>Itel</p>
-              <p>Swiss Military</p>
-              <p>OnePlus</p>
-              <p>Saregama</p>
-              <p>Nothing</p>
-              <p>Urban</p>
-              <p>Tecno</p>
-              <p>Yarr</p>
-
-              <p>NEXT</p>
-            </div>
-
-            {/* COL 6 - IMAGE */}
-            <div className="bg-gray-100 p-4 rounded flex items-center justify-center">
-              <img
-                src="https://img-prd-pim.poorvika.com/navigation/lenovo-legion.webp"
-                className="rounded-lg"
-                alt="Laptop"
-              />
-            </div>
-          </div>
+          ))}
         </div>
       )}
     </>

@@ -1,13 +1,19 @@
 
 import React, { useRef, useEffect } from "react";
+import { useNavigate } from "react-router-dom"; 
+
 
 
 const MobileTablet = () => {
+              const navigate = useNavigate(); 
+
   const boxRef = useRef(null);
 const product_deatils = [
   {
     id: 4176,
     Meta_Title: "Realme 15 Lite 5G",
+    path: "/card_detail",
+
     Meta_Description: "Realme 15 Lite 5G",
     Meta_Keyword: "Realme 15 Lite 5G",
     bar_code: "4804314144025",
@@ -54,6 +60,8 @@ const product_deatils = [
   {
     id: 4174,
     Meta_Title: "Xiaomi Pad 7Xiaomi Pad 7",
+    path: "/card_detail",
+
     Meta_Description: "Xiaomi Pad 7",
     Meta_Keyword: "Xiaomi Pad 7",
     bar_code: "7526549493002",
@@ -102,6 +110,8 @@ const product_deatils = [
   {
     id: 4173,
     Meta_Title: "Redmi Pad 2",
+    path: "/card_detail",
+
     Meta_Description: "Redmi Pad 2",
     Meta_Keyword: "Redmi Pad 2",
     bar_code: "8058685907802",
@@ -150,6 +160,8 @@ const product_deatils = [
   {
     id: 4172,
     Meta_Title: "Samsung Galaxy Tab A11",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy Tab A11",
     Meta_Keyword: "Samsung Galaxy Tab A11",
     bar_code: "1080152526800",
@@ -198,6 +210,8 @@ const product_deatils = [
   {
     id: 4171,
     Meta_Title: "Samsung Galaxy Tab S11 Ultra",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy Tab S11 Ultra",
     Meta_Keyword: "Samsung Galaxy Tab S11 Ultra",
     bar_code: "3538319661874",
@@ -246,6 +260,8 @@ const product_deatils = [
   {
     id: 4170,
     Meta_Title: "Samsung Galaxy Tab S11",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy Tab S11",
     Meta_Keyword: "Samsung Galaxy Tab S11",
     bar_code: "4321262570718",
@@ -294,6 +310,8 @@ const product_deatils = [
   {
     id: 4169,
     Meta_Title: "VIVO V60e 5G",
+    path: "/card_detail",
+
     Meta_Description: "VIVO V60e 5G",
     Meta_Keyword: "VIVO V60e 5G",
     bar_code: "4983244174101",
@@ -341,6 +359,8 @@ const product_deatils = [
   {
     id: 4168,
     Meta_Title: "Motorola Edge 60 5G",
+    path: "/card_detail",
+
     Meta_Description: "Motorola Edge 60 5G",
     Meta_Keyword: "Motorola Edge 60 5G",
     bar_code: "2784795184944",
@@ -389,6 +409,8 @@ const product_deatils = [
   {
     id: 4165,
     Meta_Title: "Samsung Galaxy S25 FE 5G",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy S25 FE 5G",
     Meta_Keyword: "Samsung Galaxy S25 FE 5G",
     bar_code: "9977574635352",
@@ -436,6 +458,8 @@ const product_deatils = [
   {
     id: 4146,
     Meta_Title: "Realme 15x 5G",
+    path: "/card_detail",
+
     Meta_Description: "Realme 15x 5G",
     Meta_Keyword: "Realme 15x 5G",
     bar_code: "4323150201193",
@@ -483,7 +507,10 @@ const product_deatils = [
   {
     id: 4118,
     Meta_Title: "Samsung Galaxy F36 5G",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy F36 5G",
+
     Meta_Keyword: "Samsung Galaxy F36 5G",
     bar_code: "9168546407804",
     bar_code_image: null,
@@ -530,6 +557,8 @@ const product_deatils = [
   {
     id: 4102,
     Meta_Title: "VIVO T4 Pro 5G",
+    path: "/card_detail",
+
     Meta_Description: "VIVO T4 Pro 5G",
     Meta_Keyword: "VIVO T4 Pro 5G",
     bar_code: "4227504238135",
@@ -577,6 +606,8 @@ const product_deatils = [
   {
     id: 4101,
     Meta_Title: "VIVO T4 Lite 5G",
+    path: "/card_detail",
+
     Meta_Description: "VIVO T4 Lite 5G",
     Meta_Keyword: "VIVO T4 Lite 5G",
     bar_code: "9444742693259",
@@ -625,6 +656,8 @@ const product_deatils = [
   {
     id: 4100,
     Meta_Title: "VIVO T4R 5G",
+    path: "/card_detail",
+
     Meta_Description: "VIVO T4R 5G",
     Meta_Keyword: "VIVO T4R 5G",
     bar_code: "6754994822202",
@@ -672,6 +705,8 @@ const product_deatils = [
   {
     id: 4099,
     Meta_Title: "VIVO T4 5G",
+    path: "/card_detail",
+
     Meta_Description: "VIVO T4 5G",
     Meta_Keyword: "VIVO T4 5G",
     bar_code: "8768367291715",
@@ -719,6 +754,8 @@ const product_deatils = [
   {
     id: 4098,
     Meta_Title: "OPPO K13 5G",
+    path: "/card_detail",
+
     Meta_Description: "OPPO K13 5G",
     Meta_Keyword: "OPPO K13 5G",
     bar_code: "7631965234396",
@@ -766,6 +803,8 @@ const product_deatils = [
   {
     id: 4093,
     Meta_Title: "POCO C71",
+    path: "/card_detail",
+
     Meta_Description: "POCO C71",
     Meta_Keyword: "POCO C71",
     bar_code: "3251137716785",
@@ -813,6 +852,8 @@ const product_deatils = [
   {
     id: 4092,
     Meta_Title: "Samsung Galaxy M36 5G",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy M36 5G",
     Meta_Keyword: "Samsung Galaxy M36 5G",
     bar_code: "2361468346498",
@@ -860,6 +901,8 @@ const product_deatils = [
   {
     id: 4091,
     Meta_Title: "Apple iPhone 16e",
+    path: "/card_detail",
+
     Meta_Description: "Apple iPhone 16e",
     Meta_Keyword: "Apple iPhone 16e",
     bar_code: "1372408641055",
@@ -907,6 +950,8 @@ const product_deatils = [
   {
     id: 4090,
     Meta_Title: "Samsung Galaxy Flip7 FE 5G",
+    path: "/card_detail",
+
     Meta_Description: "Samsung Galaxy Flip7 FE 5G",
     Meta_Keyword: "Samsung Galaxy Flip7 FE 5G",
     bar_code: "9479227910491",
@@ -1044,6 +1089,7 @@ const product_deatils = [
           {product_deatils.map((item) => (
             <div
               key={item.id}
+              onClick={() => item.path && navigate(item.path)} 
               className="
               min-w-[220px]
               bg-gradient-to-br from-white to-gray-50

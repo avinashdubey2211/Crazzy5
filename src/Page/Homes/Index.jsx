@@ -17,7 +17,10 @@ import Banner4 from "../../Pages/ Banner4/ Banner";
 import Mobile from "../../Pages/MobileAccessories/Mobile";
 import Banner5 from "../../Pages/Banner5/Banner5";
 import Fooder from "../../Shared/Fooder/Fooder";
-
+import Best_Selling from "../../Pages/DressMatrial/Best_Selling";
+import Login1 from "../../Pages/Login1/Login1";
+import Header4 from "../../Shared/Header4/header4"
+import Cutton_Silk_Sarees from "../../Pages/Cutton_Silk_Sarees/Cutton_Silk_Sarees";
 const Index = () => {
   return (
     <>
@@ -37,7 +40,11 @@ const Index = () => {
       <Banner4 />
       <Mobile />
       <Banner5 />
-      <Fooder/>
+      <Fooder />
+      <Best_Selling />
+      <Cutton_Silk_Sarees/>
+      <Login1 />
+     <Header4/>
     </>
   );
 };
